@@ -170,6 +170,6 @@ git push -u origin this-is-my-new-branch
 2. pull origin main
 3. delete branch or if you are gonna continue, switch to branch, then git merge origin
 
-## References
+# References
 
 -   https://githubtraining.github.io/training-manual/
