@@ -3,12 +3,9 @@
 | ------------------- | ------------------------- |
 | git remote -v     | Shows remote settings     |
 | git config --list | Shows the config settings |
-| git config --list | Shows the config settings |
-| git config --list | Shows the config settings |
-| git config --list | Shows the config settings |
-| git config --list | Shows the config settings |
-| git config --list | Shows the config settings |
-| git config --list | Shows the config settings |
+| git add . | Adds all changes to Staging |
+| git add . | Adds all changes to Staging |
+| git add . | Adds all changes to Staging |
 <br>
 <br>
 
