@@ -12,6 +12,7 @@
 | git log | Shows the log |
 | git clone [url] | Clones a remote repository to local |
 | git reset HEAD~ | Undo the last commit |
+| git reflog | Local undo history |
 
 <br>
 <br>
