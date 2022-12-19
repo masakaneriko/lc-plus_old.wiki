@@ -11,6 +11,7 @@
 | git checkout -b [branch-name] | Creates a new branch [branch-name] and switches to it |
 | git log | Shows the log |
 | git clone [url] | Clones a remote repository to local |
+| git reset HEAD~ | Undo the last commit |
 
 <br>
 <br>
